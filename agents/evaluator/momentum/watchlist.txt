@@ -1,0 +1,6 @@
+# Live scorecard watchlist — one ticker per line (or several per line, space/comma
+# separated). Anything after # is ignored. Used by:
+#   .venv/bin/python -m agents.evaluator.eval.live
+# Starting list = the 19 study tickers; edit freely.
+CRWD MRNA CVNA CELH PLTR MSTR TSLA ENPH NVDA ANET
+CVLT APP SMCI HOOD VST AXON CEG OKTA P

@@ -1,0 +1,53 @@
+logged_at,source,ticker,tight_day,breakout_day,field,value
+2026-11-19T08:31:24,review,CRWD,2020-04-13,2020-04-14,user_example,great setup
+2026-11-19T08:31:24,review,MRNA,2020-05-06,2020-05-07,user_example,"I like this setup, good tightness after move, supported by 10 ema"
+2026-11-19T08:31:24,review,CVNA,2020-08-27,2020-08-28,user_example,setup was goo - looks like some external factors / news etc influenced what followed but setup was good
+2026-11-19T08:31:24,review,CELH,2020-12-15,2020-12-16,user_example,"very good setup, good support and tightness"
+2026-11-19T08:31:24,review,MRNA,2026-09-16,2026-09-17,user_example,"good, im trying to understand why the tightness score was not even higher - I can see vcp here - so volatility was contracting, each swing was less volatile - should we also see last 3 days vs the move  or something? We are only looking at last 5 days? - this has now been fixed"
+2026-11-19T08:31:24,review,CVNA,2019-04-25,2019-04-26,user_example,also good but very close to earnings; setup was good
+2026-11-19T08:31:24,review,CVNA,2020-06-01,2020-06-02,user_example,this is one of the most ideal cases - I can see vcp - sdr getting tight - after a good move
+2026-11-19T08:31:24,review,CVNA,2019-04-01,2019-04-02,user_example,this is a really good setup
+2026-11-19T08:31:24,review,TSLA,2020-05-28,2020-05-29,user_example,"good, beautiful - I understand that the move started from 2 april instead of 18 march and that’s because it was a pullback - will keep this in mind because we might want a different engine for the longer setups where pullbacks are allowed more."
+2026-11-19T08:31:24,review,TSLA,2024-12-04,2024-12-05,user_example,this is good
+2026-11-19T08:31:24,review,NVDA,2022-11-29,2022-11-30,user_example,good
+2026-11-19T08:31:24,review,CVNA,2024-10-21,2024-10-22,user_example,good
+2026-11-19T08:31:24,review,TSLA,2025-05-23,2025-05-27,user_example,also good but didn’t work out
+2026-11-19T08:31:24,review,CVLT,2024-11-05,2024-11-06,user_example,most of the move was in 1 day - its actually like a gap up setp = but okay for now
+2026-11-19T08:31:24,review,APP,2021-11-08,2021-11-09,user_example,"good, but earnings was next day"
+2026-11-19T08:31:24,review,NVDA,2023-07-11,2023-07-12,user_example,this is a good one
+2026-11-19T08:31:24,review,MSTR,2023-01-31,2023-02-01,user_example,this is a good setup - I think its marked weak because earnings the next day- for this strategy it is good
+2026-11-19T08:31:24,review,MSTR,2025-05-07,2025-05-08,user_example,"this is also good tbh, sideways is less number of days but good setup - I think number of days in the base should also be a factor in base score - base depth and base number of days - or maybe in tightness - but if its getting tighter - and the number of days is higher - and its also riding the rising ma that is a better thing"
+2026-11-19T08:31:24,review,ENPH,2019-04-02,2019-04-03,user_example,this was a good setup - so was 25 april
+2026-11-19T08:31:24,review,APP,2024-08-28,2024-08-29,user_example,good
+2026-11-19T08:31:24,review,ENPH,2025-12-31,2026-01-02,user_example,is the move score here low because the % move is less or explosiveness? Also this is below 200 ma I ma thinking if we should have something related to the long term trend in there as well - setup was stiil good
+2026-11-19T08:31:24,review,CELH,2020-10-21,2020-10-22,user_example,okay this had 44 days of base - not sure if it’s a good thing or a bad thing really - but the setup is good - we might need something to tell us the ideal length of base for different duration and size of bmoves - like is the momentum from the earlier move lost or is it still there - qullamaggie has some thought process on too long sideways vs too short - but for our scurrent setup - this is still good
+2026-11-19T08:31:24,review,OKTA,2020-06-24,2020-06-25,user_example,"good setup, why is 4 may 2020 not in this list for okta , which also seems like  a good case - but this setup is nice"
+2026-11-19T08:31:24,review,MRNA,2020-06-12,2020-06-15,user_example,it dipped so much below the 50 ma during basing - did that cause any negative impact on the support?8 july should have been scored higher than this setup - bevcause it is tightning better - the bounces off 50 are there is you look at the base - from this to 8 july - more and more tightneing is there tighnes on 8 july ->60.79 and support is -> 52.86 - how is support and tighntness kind of equl here?
+2026-11-19T08:31:24,review,MRNA,2022-08-02,2022-08-03,user_example,"good setup, this is earnings breakout though - don’t trade near earnings"
+2026-11-19T08:31:24,review,MRNA,2020-07-08,2020-07-09,user_example,base contraction 0.28 - is that a good score - is it influencing positively to tightness?
+2026-11-19T08:31:24,review,VST,2020-05-27,2020-05-28,user_example,nice
+2026-11-19T08:31:24,review,TSLA,2020-01-29,2020-01-30,user_example,good
+2026-11-19T08:31:24,review,TSLA,2023-03-30,2023-03-31,user_example,okay this is a good exampple - I would have not traded it becasuse price is below 200ma - which measn long term downtrend - becomes hard - but still a good setup
+2026-11-19T08:31:24,review,CELH,2025-05-05,2025-05-06,user_example,right one day before earnings - don’t trust it but the setup was good
+2026-11-19T08:31:24,review,CVNA,2024-01-18,2024-01-19,user_example,so it got 70 score for bouncing off the 50 sma - yes it should not be given any credit for being aboev 10/20 ema in the first few days because it didn’t really cruise it
+2026-11-19T08:31:24,review,OKTA,2026-06-25,2026-06-26,user_example,good
+2026-11-19T08:31:24,review,APP,2025-05-07,2025-05-08,user_example,move score here is less because the move was small - fair
+2026-11-19T08:31:24,review,TSLA,2024-05-20,2024-05-21,user_example,okay - cool - scoring seems right
+2026-11-19T08:31:24,review,AXON,2019-02-01,2019-02-04,user_example,just 2 consecutive days before this was a move upwards - how was that not counted in tightness - 29 jan was a better tight day - I think it should have been scored more - I see that it is not here because breakout didn’t happen at 3% but still that was more tight - here if you look at last 2-3 days - thats already broken some tightness - maybe if we take in the last 3 day ADR aslo it will help
+2026-11-19T08:31:24,review,MRNA,2021-01-20,2021-01-21,user_example,good
+2026-11-19T08:31:24,review,ENPH,2025-07-21,2025-07-22,user_example,this seems odd - this was not even a move - but I guess I could filter on move days - again long term decline - I would stay out
+2026-11-19T08:31:24,review,P,2026-09-16,2026-09-17,user_example,good
+2026-11-19T08:31:24,review,APP,2025-07-30,2025-07-31,user_example,this is also a launchpad setup when all mas come together - maybe we do something about that later because price is intermingled with all 3 mas - but by current logic - support from mas might not be true - may need another find for this setup
+2026-11-19T08:31:24,review,TSLA,2019-07-09,2019-07-10,user_example,good setup below 200ma
+2026-11-19T08:31:24,review,APP,2024-09-10,2024-09-11,user_example,good
+2026-11-19T08:31:24,review,CVLT,2026-09-11,2026-09-14,user_example,good
+2026-11-19T08:31:24,review,VST,2020-08-17,2020-08-18,user_example,this might just be another example of too much sideways movement I want to research about this - or is it just that bounces off ma was not there - too much sideways also means mas becoming flat - I rememeber qulaamagie saying the support or bounce in tightness should be on rising mas
+2026-11-19T08:31:24,review,CELH,2026-01-16,2026-01-20,user_example,"nothing objectively wrong with the setup, but no momentum in the next 3 days"
+2026-11-19T08:31:24,review,MRNA,2020-11-24,2020-11-25,user_example,weak
+2026-11-19T08:31:24,review,CEG,2022-02-25,2022-02-28,user_example,"yes volatility contraction has happpened nicely here so tightness scores are good, and base score is low because it has given back 90% that is also good"
+2026-11-19T08:31:24,review,MSTR,2026-02-27,2026-03-02,user_example,all the gain was in 1 day - im not sure how I feel about this - I wouldn’t have traded it for multiple reasons - major being it is so far below the 200 sma. - means long term downtrend
+2026-11-19T08:31:24,review,CEG,2024-12-31,2025-01-02,user_example,support was not great here - there was a failed rally of 20% - interested to know why it was not counted as a separate rally - mayeb because it didn’t drop by 3 ADR - intrigued
+2026-11-19T08:31:24,review,MRNA,2025-02-12,2025-02-13,user_example,"this is a bad setup- because by the time of the tight day - the move returns have been given back completely, also price is lower than the start of the move"
+2026-11-19T08:31:24,review,TSLA,2020-11-16,2020-11-17,user_example,good
+2026-11-19T08:31:24,review,OKTA,2019-11-15,2019-11-18,user_example,weak
+2026-11-19T08:31:24,review,ENPH,2025-05-07,2025-05-08,user_example,bad setup - I think base 0 means everything is given back and more - this is actually in a stage 4 decline- maybe current price should see that the move gains have lost
