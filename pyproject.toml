@@ -24,6 +24,8 @@ dependencies = [
     "pdfplumber>=0.11.9",
     "pytesseract>=0.3.13",
     "pdf2image>=1.17.0",
+    "tvkit>=0.18.1 ; python_full_version >= '3.11'",
+    "pyarrow>=24.0.0",
 ]
 
 [tool.hatch.build.targets.wheel]
@@ -32,3 +34,9 @@ packages = ["agents", "mcp"]
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "nbconvert>=7.17.1",
+]

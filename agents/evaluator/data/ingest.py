@@ -22,6 +22,10 @@ opening-range metrics) are opt-in add-ons or standalone passes:
     .venv/bin/python -m agents.evaluator.data.ingest --intraday-only  # ONLY hourly (skip daily/eps)
     .venv/bin/python -m agents.evaluator.data.ingest --sectors-only   # ONLY sector/industry
 
+Market breadth (% of stocks above 20/50/200-day — TradingView MMTW/MMFI/MMTH via
+tvkit) is refreshed on every run (3 quick fetches; a failure doesn't stop the run):
+    .venv/bin/python -m agents.evaluator.data.ingest --breadth-only   # ONLY breadth
+
 Resume-safe: already-cached items are skipped unless --force is given. The
 revenue pass prioritises tickers by setup count (most-analytically-valuable
 first). SEC has no daily cap (just ~10 req/s fair-use), so the whole universe
@@ -166,7 +170,17 @@ def ingest(tickers: list[str], *, force: bool = False, with_eps: bool = True,
     return res
 
 
+def ingest_breadth() -> None:
+    """Refresh the market-breadth cache (MMTW/MMFI/MMTH). Never raises."""
+    from . import breadth
+    for name, status in breadth.ingest().items():
+        print(f"breadth {name}: {status}")
+
+
 def main(argv: list[str]) -> None:
+    if "--breadth-only" in argv:
+        ingest_breadth()
+        return
     force = "--force" in argv
     with_eps = "--no-eps" not in argv
     limit = None
@@ -205,6 +219,7 @@ def main(argv: list[str]) -> None:
         if "--intraday-only" in argv:
             return
 
+    ingest_breadth()
     print(f"Ingesting {len(tickers)} tickers (force={force}, eps={with_eps}) "
           f"+ benchmarks {BENCHMARKS} ...")
     res = ingest(tickers, force=force, with_eps=with_eps)
