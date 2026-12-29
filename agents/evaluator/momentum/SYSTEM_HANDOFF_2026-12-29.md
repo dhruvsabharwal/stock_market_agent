@@ -413,15 +413,15 @@ Paths are from the repo root. `M/` = `agents/evaluator/momentum/`, `RUN/` = `age
 | `M/research/final_rules_2025_26.py` | **The December test** |
 | `M/research/final_rules_breakdown.py` | The 21 splits |
 | `M/research/taken_trades_review.py` | The 747-trade workbooks |
-| `M/research/recovered/` | 32 scratch scripts recovered from the chat log on Dec 29 (below) |
+| `M/research/recovered/` | 11 scripts recovered from the chat log on Dec 29 (below). 21 one-off analyses were removed; they are in git at `cd6abb6` |
 | `agents/evaluator/market/context.py` | Market regime |
 | `mcp/stock_market_server.py` | MCP tools: `daily_plan`, `intraday_check`, `record_decision`, `journal_report`, `scan_breakouts`, `score_momentum_setup`, `market_context`, `backtest_summary` |
 
 **Recovered scripts.** The originals were in a temporary folder that has been cleared.
 - `isim.py` is the simulator that produced every entry, stop and exit. Re-run on 60+ stocks, it matched the stored entry, stop and R values exactly.
-- `ianalyze.py` adds the features and writes `icross.pkl`. `iport.py` and `icombo.py` are the Dec 2 portfolios.
+- `ianalyze.py` adds the features and writes `icross.pkl`. `iport.py` is the Dec 2 portfolio.
 - `allrules.py` and `hisuni.py` build the candidate lists. `tparts.py` builds the tightness parts. `chk.py` is the Dec 29 check.
-- The rest are one-off analyses. **Only `isim.py`, `tparts.py` (40 setups, exact match) and `chk.py` have been re-run since recovery.** Most of the others expect a folder argument and input files that no longer exist (`allrules.pkl`, `hisuni_new.pkl`, `hisscan_all.pkl`, `isim.pkl`), so rebuild those first.
+- `fetch30.py` downloads the 30-min bars. `coverage.py`, `taken_sets.py` and `missed_breakouts.py` build inputs for the review workbooks. **Only `isim.py`, `tparts.py` (40 setups, exact match) and `chk.py` have been re-run since recovery.** Most of the others expect a folder argument and input files that no longer exist (`allrules.pkl`, `hisuni_new.pkl`, `hisscan_all.pkl`, `isim.pkl`), so rebuild those first.
 
 **Data and results** (git-ignored: they exist only on this Mac)
 
